@@ -30,6 +30,8 @@ I am **Sreya Bondili**, a B.Tech Computer Science and Engineering student at NBK
   A multi-vendor e-commerce analytics platform built with Python, FastAPI, React.js, Streamlit, MySQL, Scikit-learn, and MLflow for vendor management, inventory tracking, role-based access control, and ML-based sales forecasting.
 - **Knowledge-Based RAG Chatbot**
   A Retrieval-Augmented Generation chatbot built with Python, LangChain, Streamlit, FAISS, BM25, and Groq API to answer natural-language queries from uploaded PDF documents with real-time streaming.
+- **Order Aggregator – Python**
+  A Python-based project using File Handling and Data Processing to read and validate order records from `orders.txt`, aggregate order information into `summary_report.txt`, and maintain a separate `error_log.txt` for invalid records.
 
 ## Getting Started
 
