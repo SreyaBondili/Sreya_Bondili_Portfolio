@@ -95,7 +95,7 @@ export const PROJECTS = {
       "Analytics for sales, revenue, inventory, and vendor performance",
       "Interactive dashboards with ML-based sales forecasting",
     ],
-    githubUrl: "",
+    githubUrl: "https://github.com/SreyaBondili/ShopSense",
     liveUrl: "",
   },
   secondary: {
